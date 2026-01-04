@@ -1,0 +1,9 @@
+###-Sorting the list-###
+what are the difference between sorted() and .sort()
+Well, it is not only about the dot 
+while the first is a function , the second is a method.
+sorted() <- between the brackets we put the list we would like to sort in Alphabetical order.However, 
+it does not modify the original list , but gives a new sorted list
+.sort() <- this modifier is put right after a function {car_list.sort()} 
+and it modifies the list itself. As a result , the original list gets changed    
+-------------------------------------------------------------------------------------------------------
